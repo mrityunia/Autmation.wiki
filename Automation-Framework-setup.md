@@ -1,4 +1,4 @@
-[For Download with image](https://github.com/mrityunia/Autmation/blob/master/Automation%20Setup%20Documentation.docx)   
+[For Download with image](https://github.com/mrityunia/Autmation/blob/master/Automation%20Setup%20Documnetation%20V2.0.pdf)   
 
                                                   Well Come to Automation Testing  
 
